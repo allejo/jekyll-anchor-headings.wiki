@@ -1,3 +1,17 @@
+Here is a page of examples that have been provided by users 🎉
+
+> **Contributing Your Examples**
+>
+> You may add your own examples to this page but please do so respectfully.
+>
+> - Only add new examples at the bottom of the document
+> - Don't break or remove others' examples
+> - Update the Table of Contents (TOC) with your new example
+
+## Table of Contents
+
+- [GitHub-style Octicon Links](#github-style-octicon-links)
+
 ## GitHub-style Octicon Links
 
 [**@ritchiecarroll**](https://github.com/ritchiecarroll) ([GridProtectionAlliance](https://github.com/GridProtectionAlliance)) has provided us with a snippet to add a GitHub-style link octicon next to headings. Making use of the `anchorBody` parameter, he is embedding an SVG of the said octicon.
