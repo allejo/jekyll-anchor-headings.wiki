@@ -27,8 +27,8 @@ Relying on a CSS class to exist may cause concerns for some. A common approach i
 
 ## Hiding links entirely for screen readers
 
-Lastly, maybe you just don't want your links to be read by screen readers. To achieve this, you can use `aria-hidden` to hide these links.
+Lastly, maybe you just don't want your links to be read by screen readers. To achieve this, you can use `aria-hidden` and `tabindex="-1"` to hide these links and not make them focusable.
 
 ```liquid
-{% include anchor_headings.html html=text anchorAttrs='aria-hidden="true"' anchorBody="#" %}
+{% include anchor_headings.html html=text anchorAttrs='aria-hidden="true" tabindex="-1"' anchorBody="#" %}
 ```
