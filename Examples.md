@@ -26,33 +26,27 @@ Here is a page of examples that have been provided by users 🎉
 
 ```css
 h1 {
-  margin-left: -20px;
-  padding-left: 10px; 
+  text-indent: -12px;
 }
 
 h2 {
-  margin-left: -18px;
-  padding-left: 10px; 
+  text-indent: -10px;
 }
 
 h3 {
-  margin-left: -16px;
-  padding-left: 10px; 
+  text-indent: -8px;
 }
 
 h4 {
-  margin-left: -14px;
-  padding-left: 10px; 
+  text-indent: -6px;
 }
 
 h5 {
-  margin-left: -12px;
-  padding-left: 10px; 
+  text-indent: -4px;
 }
 
 h6 {
-  margin-left: -10px;
-  padding-left: 10px; 
+  text-indent: -2px;
 }
 
 h1 .octicon, h2 .octicon, h3 .octicon, h4 .octicon, h5 .octicon, h6 .octicon  {
